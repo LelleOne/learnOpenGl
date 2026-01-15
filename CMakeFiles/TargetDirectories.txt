@@ -1,0 +1,3 @@
+/home/lelle/Desktop/programing/openGl/learnOpenGl/CMakeFiles/openGlTest.dir
+/home/lelle/Desktop/programing/openGl/learnOpenGl/CMakeFiles/edit_cache.dir
+/home/lelle/Desktop/programing/openGl/learnOpenGl/CMakeFiles/rebuild_cache.dir
